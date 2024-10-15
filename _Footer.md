@@ -1,0 +1,1 @@
+This is the Main CS:PO Wiki page! please be respectful to everyone, profanity is accepted
